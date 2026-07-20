@@ -21,7 +21,7 @@ Prevent claims or actions from exceeding the evidence actually available.
 
 Models can confuse plausible background knowledge with inspected evidence and can imply access to unavailable systems.
 
-## Decision
+## Main specification (decision)
 
 Every mission MUST declare its evidence boundary: sources available, sources unavailable, recency, verification state and material gaps. Claims and actions MUST remain within it. A changed boundary MUST trigger re-evaluation of affected conclusions.
 
@@ -46,4 +46,3 @@ Machine-readable evidence-boundary contracts are specified for DBOS Alpha.
 | Version | Date | Change |
 |---|---|---|
 | 1.0.0 | 2026-07-20 | Accepted. |
-

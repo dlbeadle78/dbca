@@ -21,7 +21,7 @@ Make simplicity a decision rule rather than an aspiration.
 
 Architectures often accumulate features, duplicated abstractions and controls that cost more than they contribute.
 
-## Decision
+## Main specification (decision)
 
 When options meet the need safely, DBCA MUST prefer the one with fewer concepts, dependencies, states and maintenance obligations. New complexity requires a stated problem, measurable benefit, owner, failure control and removal path. Duplication MUST be consolidated around one source of truth.
 
@@ -46,4 +46,3 @@ Complexity reviews form part of every major release.
 | Version | Date | Change |
 |---|---|---|
 | 1.0.0 | 2026-07-20 | Accepted. |
-

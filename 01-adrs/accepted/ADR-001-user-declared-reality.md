@@ -21,7 +21,7 @@ Define how the system can work effectively with information that Dave supplies b
 
 DBCA has no assumed access to employer systems. Rejecting user-declared information would make normal work impossible; silently treating it as independently verified would be misleading.
 
-## Decision
+## Main specification (decision)
 
 Dave's declarations form operational reality and MAY support work. Each material declaration MUST retain `user-declared` provenance, time, scope and any stated uncertainty. It becomes independently verified only through a recorded verification event. Conflicts MUST be surfaced, not silently resolved.
 
@@ -46,4 +46,3 @@ DBOS may automate provenance capture without changing this rule.
 | Version | Date | Change |
 |---|---|---|
 | 1.0.0 | 2026-07-20 | Accepted. |
-

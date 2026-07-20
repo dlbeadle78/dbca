@@ -21,7 +21,7 @@ Prevent success in one capability from creating unjustified confidence in anothe
 
 Reliability varies by capability, subject, evidence quality, context, model, tool and version.
 
-## Decision
+## Main specification (decision)
 
 Trust MUST be represented as a scoped record containing capability, context, version, evidence, confidence, delegation level, expiry and failure history. A material change to model, tool, method or data source resets or reduces trust until revalidated.
 
@@ -46,4 +46,3 @@ Calibration evidence may refine trust bands while preserving capability scope.
 | Version | Date | Change |
 |---|---|---|
 | 1.0.0 | 2026-07-20 | Accepted. |
-

@@ -21,7 +21,7 @@ Ensure quality is built into work rather than added as a final proofreading step
 
 Important failures include unsupported acceptance and unsupported rejection, inconsistency, stale facts, missed constraints and irrecoverable action.
 
-## Decision
+## Main specification (decision)
 
 Each material workflow MUST define input gates, quality controls, verification, false-positive and false-negative checks, acceptance conditions, failure recovery and learning capture. Risk determines control depth. No output is complete merely because it is fluent or formatted.
 
@@ -46,4 +46,3 @@ Outcome data will calibrate which controls add value.
 | Version | Date | Change |
 |---|---|---|
 | 1.0.0 | 2026-07-20 | Accepted. |
-

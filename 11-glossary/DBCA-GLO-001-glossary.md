@@ -9,7 +9,7 @@
 | Scope | Canonical DBCA vocabulary |
 | Dependencies | Terminology Standard |
 | Related ADRs | ADR-001 to ADR-010 |
-| Related documents | [Object model](../../02-architecture/object-model/DBCA-ARC-005-object-model.md) |
+| Related documents | [Object model](../02-architecture/object-model/DBCA-ARC-005-object-model.md) |
 | Principles supported | Clarity; traceability; evidence typing |
 
 ## Purpose
@@ -64,4 +64,3 @@ Add terms when they are reused across at least two substantive documents or are 
 | Version | Date | Change |
 |---|---|---|
 | 1.0.0 | 2026-07-20 | Initial glossary. |
-

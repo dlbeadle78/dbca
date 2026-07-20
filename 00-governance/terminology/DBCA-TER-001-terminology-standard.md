@@ -18,7 +18,7 @@ This standard prevents ambiguous or inconsistent use of core terms.
 
 ## Main specification
 
-Canonical terms and definitions live in the Glossary. Documents MUST use UK English. They MUST use “criteria” for both singular-reference constructions and plural sets; “criterion” is prohibited by user standard. Normative statements use MUST, SHOULD and MAY as defined in the Glossary.
+Canonical terms and definitions live in the Glossary. Documents MUST use UK English. They MUST use “criteria” for singular-reference constructions and plural sets. Normative statements use MUST, SHOULD and MAY as defined in the Glossary.
 
 DBCA means the architecture and professional intelligence repository. DBOS means its operational implementation. Dave Brain means the intended collaborative system as a whole and must not be used to imply personhood or access.
 
@@ -41,4 +41,3 @@ The glossary may expand through controlled change without altering existing mean
 | Version | Date | Change |
 |---|---|---|
 | 1.0.0 | 2026-07-20 | Initial terminology standard. |
-

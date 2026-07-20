@@ -21,7 +21,7 @@ Protect the architecture source of truth from implementation-specific coupling.
 
 Application code, prompts, databases and integrations change faster than governing architecture. Combining them obscures authority and makes implementation choices appear constitutional.
 
-## Decision
+## Main specification (decision)
 
 DBCA contains governance, architecture, professional intelligence, standards, workflows, contracts, diagrams and templates only. DBOS contains application code, application prompts, databases, websites, automations, interfaces, integrations and operational tools. DBOS MUST depend on a declared DBCA version. DBCA MUST NOT import, execute or depend on DBOS.
 
@@ -46,4 +46,3 @@ The DBOS Alpha backlog defines the first implementation dependency.
 | Version | Date | Change |
 |---|---|---|
 | 1.0.0 | 2026-07-20 | Accepted. |
-

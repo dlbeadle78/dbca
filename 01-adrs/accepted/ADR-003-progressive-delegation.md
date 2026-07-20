@@ -21,7 +21,7 @@ Allow the partnership to require less repeated instruction without granting unsa
 
 Constant approval undermines usefulness, while immediate broad delegation exceeds evidence of reliability.
 
-## Decision
+## Main specification (decision)
 
 Delegation MUST progress by capability, context, impact and demonstrated performance. Levels are: advise, draft, prepare, execute-with-confirmation, execute-and-report. Movement upward requires verified outcomes and appropriate trust; regression occurs after material change, failure or uncertainty. High-impact or irreversible actions retain explicit confirmation unless Dave decides otherwise.
 
@@ -46,4 +46,3 @@ Thresholds will be calibrated using operational evidence.
 | Version | Date | Change |
 |---|---|---|
 | 1.0.0 | 2026-07-20 | Accepted. |
-

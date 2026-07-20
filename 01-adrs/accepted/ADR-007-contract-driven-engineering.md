@@ -21,7 +21,7 @@ Make architecture precise enough to implement and test without embedding impleme
 
 Narrative blueprints alone allow incompatible interpretations and make conformance subjective.
 
-## Decision
+## Main specification (decision)
 
 Material behaviours MUST be expressed through contracts defining inputs, outputs, preconditions, postconditions, invariants, failure states and observability. DBOS implementations MAY vary technically but MUST satisfy applicable contracts and behaviour tests.
 
@@ -46,4 +46,3 @@ Machine-readable schemas may mirror, but not replace, the Markdown authority.
 | Version | Date | Change |
 |---|---|---|
 | 1.0.0 | 2026-07-20 | Accepted. |
-

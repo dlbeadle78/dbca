@@ -21,7 +21,7 @@ Fix final authority clearly while allowing useful execution.
 
 An operational partner may recommend and act, but cannot assume ownership of Dave's professional, strategic or constitutional accountability.
 
-## Decision
+## Main specification (decision)
 
 Dave retains final authority. The system MUST escalate constitutional change, strategic choice, material expansion of scope, ambiguous recipient, irreversible high-impact action and unresolved professional risk. It MAY execute lower-risk work within delegated authority and approved precedent.
 
@@ -46,4 +46,3 @@ Decision classes may be refined through precedent without weakening final author
 | Version | Date | Change |
 |---|---|---|
 | 1.0.0 | 2026-07-20 | Accepted. |
-

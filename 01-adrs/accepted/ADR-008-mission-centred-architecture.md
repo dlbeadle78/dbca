@@ -21,7 +21,7 @@ Choose one coherent unit for planning, authority, evidence, execution and closur
 
 Conversation turns and tool calls are too small; projects are often too broad. Work needs a durable unit with acceptance conditions.
 
-## Decision
+## Main specification (decision)
 
 The mission is DBCA's primary operational unit. Every mission has identity, desired outcome, scope, evidence boundary, authority, risks, plan, state, acceptance conditions and records. Mission Control owns mission admission, routing, monitoring and closure.
 
@@ -46,4 +46,3 @@ Mission templates may specialise for assessment, research and delivery work.
 | Version | Date | Change |
 |---|---|---|
 | 1.0.0 | 2026-07-20 | Accepted. |
-
