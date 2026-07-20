@@ -16,10 +16,12 @@
 
 This standard controls changes to DBCA so that the repository remains coherent, reviewable and implementation-independent.
 
+## Main specification
+
 ## Contribution rules
 
 1. Start with the controlling source and follow the authority order in the root README.
-2. Use UK English and the term “criteria”, never “criterion”.
+2. Use UK English and “criteria” for singular-reference constructions and plural sets.
 3. Use the controlled document template for substantive documents.
 4. Give each document a stable ID and semantic version.
 5. Link dependencies, ADRs and related documents with relative Markdown links.
@@ -42,7 +44,7 @@ This standard controls changes to DBCA so that the repository remains coherent, 
 
 Commits must be small enough to review, use an imperative summary, and contain one coherent change. A release must pass structural, link, metadata, terminology, duplication and conformance checks.
 
-## Non-responsibilities
+## Boundaries and non-responsibilities
 
 This file does not grant approval, define DBOS delivery practice or replace professional quality review.
 
@@ -59,4 +61,3 @@ Automated linting may implement these checks in DBOS or a repository tool withou
 | Version | Date | Change |
 |---|---|---|
 | 1.0.0 | 2026-07-20 | Initial standard. |
-
